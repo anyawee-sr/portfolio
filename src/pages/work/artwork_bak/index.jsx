@@ -1,4 +1,4 @@
-import classes from '../../../styles/Page.module.css';
+import classes from '@/styles/Page.module.css';
 import ImageRow from '@/components/ImageRow';
 
 const ArtworkPage = () => {
